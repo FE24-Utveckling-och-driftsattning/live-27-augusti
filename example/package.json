@@ -1,0 +1,14 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "aws lambda update-function-code --function-name fe24-get-pokemons --zip-file fileb://Arkiv.zip"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
